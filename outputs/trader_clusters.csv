@@ -1,0 +1,4 @@
+cluster,n_accounts,avg_trades_per_day,avg_size,avg_win_rate,avg_pnl,long_share
+0,10,71.58,2029.75,0.47,222291.03,0.73
+1,5,318.8,1257.0,0.4,1272055.87,0.5
+2,17,76.04,675.78,0.37,100809.96,0.19

@@ -1,0 +1,5 @@
+size_segment,sentiment_bucket,avg_pnl,avg_trades,avg_size,avg_long_short
+Low Size,Fear,3217.11,113.92,2161.73,55.8
+Low Size,Greed,4415.15,95.33,2675.55,10.55
+High Size,Fear,8523.43,90.85,19331.78,27.31
+High Size,Greed,3663.18,44.21,11776.35,21.16
